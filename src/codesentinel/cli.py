@@ -110,13 +110,3 @@ def build_parser() -> argparse.ArgumentParser:
     serve_p.set_defaults(func=_cmd_serve)
 
     return parser
-
-
-def main() -> None:
-    parser = build_parser()
-    args = parser.parse_args()
-    sys.exit(args.func(args))
-
-
-if __name__ == "__main__":
-    main()
